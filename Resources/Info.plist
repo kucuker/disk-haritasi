@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>tr</string>
+    <key>CFBundleExecutable</key><string>DiskHaritasi</string>
+    <key>CFBundleIdentifier</key><string>local.diskharitasi.app</string>
+    <key>CFBundleName</key><string>Disk Haritası</string>
+    <key>CFBundleDisplayName</key><string>Disk Haritası</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSRequiresAquaSystemAppearance</key><true/>
+    <key>NSDesktopFolderUsageDescription</key><string>Masaüstündeki dosyaların boyutlarını ve kopyalarını göstermek için.</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>Belgeler klasörünün boyutlarını ve kopyalarını göstermek için.</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>İndirilenler klasörünün boyutlarını ve kopyalarını göstermek için.</string>
+    <key>NSRemovableVolumesUsageDescription</key><string>Harici disklerdeki dosya boyutlarını göstermek için.</string>
+    <key>NSNetworkVolumesUsageDescription</key><string>Ağ disklerindeki dosya boyutlarını göstermek için.</string>
+</dict>
+</plist>

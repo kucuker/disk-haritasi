@@ -161,3 +161,7 @@ Sources/
 ```
 
 Komut satırından açılış seçenekleri (geliştirme için): `--scan <klasör>`, `--section <overview|types|largest|duplicates|cleanup|drive>`, `--find-dups`.
+
+## Lisans
+
+[MIT](LICENSE) — özgürce kullanabilir, değiştirebilir ve dağıtabilirsiniz. Yazılım "olduğu gibi" sunulur; dosya silme işlemlerinden önce seçimlerinizi kontrol edin.
